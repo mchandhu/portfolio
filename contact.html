@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="./favicon.png">
+    <style>
+        body {
+      background-color: black;
+      padding: 20px;
+      overflow-x: hidden;
+      margin: 0;
+      
+    }
+
+    .container{
+      
+      background-color:#4a4d57;
+      /* height: 100vh; */
+      position: relative;
+      overflow: hidden;
+      min-height: 100vh;
+
+      
+
+    }
+
+     .corner-lb{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+.corner-rt{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+}
+
+    .header{
+    width:100%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+.links{
+    display:flex;
+    list-style:none;
+    gap:15px;
+    margin:0;
+    padding:0;
+}
+
+.links li a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    display:block;
+    transition:0.3s;
+}
+
+.links li a:hover{
+    background:#5b9bd5;
+}
+
+.active{
+    background:#5b9bd5;
+}
+.contact-section{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    padding:50px;
+    background:#2f3448;
+    color:white;
+}
+
+.contact-info{
+    width:35%;
+}
+
+.contact-info h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+.social-icons{
+    margin-top:30px;
+}
+
+.social-icons a{
+    text-decoration:none;
+    font-size:35px;
+    margin-right:20px;
+}
+
+.contact-form{
+    width:60%;
+    background:#3f465f;
+    padding:30px;
+}
+
+.contact-form h1{
+    margin-bottom:20px;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+}
+
+.contact-form input{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    background:#2f3448;
+    color:white;
+}
+
+.contact-form textarea{
+    width:100%;
+    height:180px;
+    padding:15px;
+    border:none;
+    background:#2f3448;
+    color:white;
+    resize:none;
+}
+
+.contact-form button{
+    margin-top:20px;
+    padding:15px 30px;
+    background:lightblue;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.contact-form button:hover{
+    background:lightskyblue;
+}
+.footer{
+    text-align:center;
+    padding:50px 0;
+    background:#3f465f;
+    color:white;
+    margin-top:0px;
+    
+}
+
+.footer-social{
+    margin-bottom:40px;
+}
+
+.footer-social a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    border:2px solid rgba(255,255,255,0.3);
+    padding:15px 25px;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.footer-social a:hover{
+    background:#5b9bd5;
+}
+
+.footer hr{
+    width:85%;
+    border:2px solid rgba(255,255,255,0.2);
+    margin:30px auto;
+}
+
+.footer-text p{
+    font-size:18px;
+    color:#ddd;
+}
+/* Tablet View */
+@media screen and (max-width: 992px){
+
+    .contact-section{
+        flex-direction:column;
+    }
+
+    .contact-info,
+    .contact-form{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .contact-info{
+        text-align:center;
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width: 768px){
+
+    body{
+        padding:10px;
+    }
+
+    .container{
+        overflow:hidden;
+        min-height:auto;
+    }
+
+    nav{
+        flex-direction:column;
+        text-align:center;
+        padding:20px 10px;
+    }
+
+    .links{
+        flex-direction:column;
+        width:100%;
+        gap:10px;
+        margin-top:15px;
+    }
+
+    .links li{
+        width:100%;
+    }
+
+    .links li a{
+        width:100%;
+        text-align:center;
+        box-sizing:border-box;
+    }
+
+    .contact-section{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .contact-info,
+    .contact-form{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .contact-info h1{
+        font-size:30px;
+    }
+
+    .contact-info p{
+        font-size:16px;
+    }
+
+    .row{
+        flex-direction:column;
+        gap:0;
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .contact-form button{
+        width:100%;
+    }
+
+    .corner-rt,
+    .corner-lb{
+        display:none;
+    }
+
+    .footer-social{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .footer-social a{
+        width:200px;
+        margin:0;
+    }
+
+    .footer-text p{
+        font-size:16px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+    
+    <div class="header">
+      <nav>
+    <h1 style="color:white;">RALEWAY</h1>
+
+    <ul class="links">
+        <li><a href="./portfolio1.html">HOME</a></li>
+        <li><a href="./about.html">ABOUT US</a></li>
+        <li><a href="./myproject.html">PROJECTS</a></li>
+        <li><a href="./blog.html">BLOG ENTRIES</a></li>
+        <li><a href="./contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+      <div style="border: 1px solid lightgray;"></div>
+    <section id="contact" class="contact-section">
+
+    <div class="contact-info">
+        <h1>GET IN TOUCH</h1>
+        <p>Feel free to contact me about projects, internships, or web development opportunities.</p>
+
+        <div class="social-icons">
+            <a href="#">💼</a>
+            <a href="#">📧</a>
+            <a href="#">📷</a>
+            <a href="#">🐱</a>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h1>SEND ME A MESSAGE</h1>
+
+        <form>
+            <div class="row">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+            </div>
+
+            <input type="text" placeholder="Subject">
+
+            <textarea placeholder="Describe Your Project"></textarea>
+
+            <button type="submit">SEND MESSAGE</button>
+        </form>
+    </div>
+    
+    </div>
+    </div>
+
+</section>
+<div class="corner-rt">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
+    </div>
+    <div class="corner-lb">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
+
+    </div>
+    
+  <footer class="footer">
+
+    <div class="footer-social">
+        <a href="#">FACEBOOK</a>
+        <a href="#">TWITTER</a>
+        <a href="#">INSTAGRAM</a>
+    </div>
+
+    <hr>
+
+    <div class="footer-text">
+        <p>© 2026 Chandrika. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="icon" href="./favicon.png">
+  <style>
+    body {
+      background-color: black;
+      padding:0;
+    margin:0;
+}
+    
+
+    .container {
+      /* border: 2px solid red; */
+      background-color:#4a4d57;
+      min-height: 100vh;
+      position: relative;
+      overflow-y: hidden;
+      /* width is not given since we need responce , if you want to give , give them in percentages */
+
+
+    }
+
+    .corner-lb{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+.corner-rt{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+}
+.corner-lb img,
+.corner-rt img{
+    height:70px;
+}
+
+    .header {
+      /* border: 2px solid red; */
+      width: 100%;
+      margin: auto;
+    }
+
+    nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+    .links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    align-items:center;
+}
+
+    .links li a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    transition:0.3s;
+}
+
+.links li a:hover{
+    background:#5b9bd5;
+}
+
+.active{
+    background:#5b9bd5;
+}
+
+
+    .containers {
+      display: flex;
+      gap: 30px;
+      padding: 30px;
+      
+
+    }
+
+    .content {
+      width: 55%;
+      background: #3f465f;
+      padding: 40px;
+      color: white;
+      
+    }
+
+    .gallery {
+      width: 45%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      transition: 0.5s;
+      display: block;
+      border-radius: 5px;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .HOME {
+      animation: fadeIn 2s ease-in-out;
+    }
+    #aboutUs {
+            padding:40px 60px;
+            /* background-color: white; */
+        }
+.about-box{
+    width:50%;
+    margin:auto;
+    text-align:center;
+    color:black;
+    padding:30px 0;
+    background-color: white;
+    /* border:3px solid red; */
+}
+
+.about-box h1{
+    /* color:white; */
+    color:black;
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.about-box p{
+    width:85%;
+    margin:auto;
+    color:black;
+    line-height:2;
+    font-size:18px;
+}
+
+.about-box hr{
+    width:100%;
+    border:1px solid black;
+    margin:30px auto;
+}
+
+        .work-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .work-card {
+            width: 350px;
+            background: white;
+            text-align: center;
+            padding-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        .work-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .footer{
+    text-align:center;
+    padding:50px 0;
+    background:#3f465f;
+    color:white;
+    margin-top:0px;
+    /* border:2px solid rgba(255,255,255,0.2); */
+}
+
+.footer-social{
+    margin-bottom:40px;
+}
+
+.footer-social a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    border:2px solid rgba(255,255,255,0.3);
+    padding:15px 25px;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.footer-social a:hover{
+    background:#5b9bd5;
+}
+
+.footer hr{
+    width:85%;
+    border:2px solid rgba(255,255,255,0.2);
+    margin:30px auto;
+}
+
+.footer-text p{
+    font-size:18px;
+    color:#ddd;
+}
+    /* now get the corner images from the website */
+    /* i made a box where the contaenthas to be scroll and the content
+    should appear only that certain layout, so the content only be scrolled instead of 
+     layout*/
+     /* Tablet View */
+@media screen and (max-width: 992px){
+
+    .about-box{
+        width:90%;
+    }
+
+    .work-container{
+        flex-wrap:wrap;
+    }
+
+    .work-card{
+        width:45%;
+    }
+    .corner-rt img,
+    .corner-lb img{
+        height:50px;
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    nav{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .links{
+        flex-direction:column;
+        gap:10px;
+        padding:0;
+    }
+
+    .links li a{
+        display:block;
+        width:100%;
+    }
+
+    .about-box{
+        width:95%;
+        padding:20px;
+        box-sizing:border-box;
+    }
+
+    .about-box p{
+        width:100%;
+    }
+
+    .work-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .work-card{
+        width:95%;
+    }
+
+    .corner-rt img,
+    .corner-lb img{
+        height:40px;
+    }
+
+    .footer-social a{
+        display:block;
+        margin:10px auto;
+        width:200px;
+    }
+}
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- height and contaent ledhu kabbati emm box avadhu -->
+    <div class="header">
+      <nav>
+        <h1 style="color: white;">RAILWAY</h1>
+        <ul class="links">
+    <li><a class="active" href="./portfolio1.html">HOME</a></li>
+    <li><a href="./about.html">ABOUT US</a></li>
+    <li><a href="./myproject.html">PROJECTS</a></li>
+    <li><a href="./blog.html">BLOG ENTRIES</a></li>
+    <li><a href="./contact.html">CONTACT</a></li>
+</ul>
+      </nav>
+      <div style="border: 1px solid ghostwhite;"></div>
+
+
+      <section id="aboutUs">
+
+        <div class="about-box">
+          <h1>ABOUT US</h1>
+
+          <p>
+            Hello, I'm Chandrika, an MCA student and aspiring Frontend Developer.
+            I am passionate about building responsive and user-friendly websites
+            using HTML, CSS, Bootstrap, and Python. I enjoy learning new
+            technologies and creating projects that solve real-world problems.
+          </p>
+
+          <hr>
+
+          <h1>OUR WORK</h1>
+        </div>
+
+        <div class="work-container">
+
+          <div class="work-card">
+            <img src="./img1.jpg">
+            <h3>Machine Learning Project</h3>
+            <p>Prediction of Smartphone Addiction using Machine Learning.</p>
+          </div>
+
+          <div class="work-card">
+            <img src="./img3.jpg">
+            <h3>Smart Grocery App</h3>
+            <p>Recipe Creator and Grocery List Generator.</p>
+          </div>
+          <div class="work-card">
+            <img src="./Portfoliosimg.png">
+            <h3>Portfolio</h3>
+            <p>A simple portfolio website.</p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+
+
+
+      
+    </div>
+  </div>
+  <div class="corner-rt">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
+    </div>
+    <div class="corner-lb">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
+
+    </div>
+    
+  <footer class="footer">
+
+    <div class="footer-social">
+        <a href="#">FACEBOOK</a>
+        <a href="#">TWITTER</a>
+        <a href="#">INSTAGRAM</a>
+    </div>
+
+    <hr>
+
+    <div class="footer-text">
+        <p>© 2026 Chandrika. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+
+</html>

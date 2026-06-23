@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="./favicon.png">
+    <style>
+        body {
+      background-color: black;
+      padding: 20px;
+      overflow-x: hidden;
+      margin: 0;
+      
+    }
+
+    .container{
+      
+      background-color:#4a4d57;
+      /* height: 100vh; */
+      position: relative;
+      overflow:hidden;
+      min-height: 100vh;
+
+      
+
+    }
+
+    .corner-lb{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+.corner-rt{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+}
+
+    nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 60px;
+}
+
+.header{
+    width:100%;
+}
+
+    .links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+    padding:0;
+    margin:0;
+}
+
+.links li a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    display:block;
+}
+
+.links li a:hover{
+    background:#5b9bd5;
+}
+
+.active{
+    background:#5b9bd5;
+}
+    #Projects{
+    padding:50px;
+}
+
+.project-title{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.project-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.5s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.project-card h3{
+    text-align:center;
+    padding:10px;
+}
+
+.project-card p{
+    padding:15px;
+    text-align:justify;
+}
+.footer{
+    text-align:center;
+    padding:50px 0;
+    background:#3f465f;
+    color:white;
+    margin-top:0px;
+    
+}
+
+.footer-social{
+    margin-bottom:40px;
+}
+
+.footer-social a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    border:2px solid rgba(255,255,255,0.3);
+    padding:15px 25px;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.footer-social a:hover{
+    background:#5b9bd5;
+}
+
+.footer hr{
+    width:85%;
+    border:2px solid rgba(255,255,255,0.2);
+    margin:30px auto;
+}
+
+.footer-text p{
+    font-size:18px;
+    color:#ddd;
+}
+/* Tablet View */
+@media screen and (max-width: 992px){
+
+    nav{
+        padding:20px;
+    }
+
+    .project-container{
+        justify-content:center;
+    }
+
+    .project-card{
+        width:45%;
+    }
+
+    .footer-social a{
+        margin:10px;
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width: 768px){
+
+    body{
+        padding:10px;
+    }
+
+    .container{
+        min-height:auto;
+        overflow:hidden;
+    }
+
+    nav{
+        flex-direction:column;
+        text-align:center;
+        padding:20px 10px;
+    }
+
+    .links{
+        flex-direction:column;
+        gap:10px;
+        width:100%;
+        margin-top:15px;
+    }
+
+    .links li{
+        width:100%;
+    }
+
+    .links li a{
+        width:100%;
+        box-sizing:border-box;
+        text-align:center;
+    }
+
+    .project-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .project-card{
+        width:95%;
+        max-width:400px;
+    }
+
+    .footer-social{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .footer-social a{
+        width:200px;
+        margin:0;
+    }
+
+    .footer-text p{
+        font-size:16px;
+    }
+    .corner-rt{
+        top:0;
+        right:0;
+    }
+
+    .corner-lb{
+        bottom:0;
+        left:0;
+    }
+    .corner-rt img,
+    .corner-lb img{
+        height:35px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    
+    <div class="header">
+      <nav>
+    <h1 style="color:white;">RALEWAY</h1>
+
+    <ul class="links">
+        <li><a href="./portfolio1.html">HOME</a></li>
+        <li><a href="./about.html">ABOUT US</a></li>
+        <li><a class="active" href="./myproject.html">PROJECTS</a></li>
+        <li><a href="./blog.html">BLOG ENTRIES</a></li>
+        <li><a href="./contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+      <div style="border: 1px solid lightgray;"></div>
+      <section id="Projects">
+    <h1 class="project-title">MY PROJECTS</h1>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <img src="./img1.jpg">
+            <h3>Smartphone Addiction Prediction</h3>
+            <p>
+                Machine Learning project that predicts addiction levels based on social media usage patterns.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <img src="./img3.jpg">
+            <h3>Smart Grocery List</h3>
+            <p>
+                Generates grocery lists and recipe suggestions from available ingredients.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <img src="./Portfoliosimg.png">
+            <h3>Portfolio Website</h3>
+            <p>
+                Responsive personal portfolio created using HTML and CSS.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+    </div>
+    </div>
+    <div class="corner-rt">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
+    </div>
+    <div class="corner-lb">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
+
+    </div>
+    
+  <footer class="footer">
+
+    <div class="footer-social">
+        <a href="#">FACEBOOK</a>
+        <a href="#">TWITTER</a>
+        <a href="#">INSTAGRAM</a>
+    </div>
+
+    <hr>
+
+    <div class="footer-text">
+        <p>© 2026 Chandrika. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

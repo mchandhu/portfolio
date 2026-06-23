@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="icon" href="./favicon.png">
+  <style>
+     body {
+      background-color: black;
+      padding: 20px;
+      overflow-x: hidden;
+      margin: 0;
+      
+    }
+
+    .container{
+    
+      background-color:#4a4d57;
+      /* height: 100vh; */
+      position: relative;
+      /* overflow-y:auto;
+      height: 90vh; */
+       min-height:100vh;
+    overflow:hidden;
+
+      
+
+    }
+
+   .corner-lb{
+    position:fixed;
+    bottom:0;
+    left:0;
+    z-index:9999;
+}
+
+.corner-rt{
+    position:fixed;
+    top:0;
+    right:0;
+    z-index:9999;
+}
+
+    .header{
+    width:100%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+.links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+    padding:0;
+    margin:0;
+}
+
+.links li a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    display:block;
+    transition:0.3s;
+}
+
+.links li a:hover{
+    background:#5b9bd5;
+}
+
+.active{
+    background:#5b9bd5;
+}
+
+
+    .containers{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:40px;
+    padding:40px;
+    width:100%;
+    box-sizing: border-box;
+
+}
+
+.content{
+    flex:1;
+    background:#4b4f59;
+    padding:40px;
+    color:white;
+    width: 700px;
+}
+
+.gallery{
+    flex:1;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .active{
+      animation: fadeIn 2s ease-in-out;
+    }
+    .footer{
+    text-align:center;
+    padding:50px 0;
+    background:#3f465f;
+    color:white;
+    margin-top:0px;
+    
+}
+
+.footer-social{
+    margin-bottom:40px;
+}
+
+.footer-social a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    border:2px solid rgba(255,255,255,0.3);
+    padding:15px 25px;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.footer-social a:hover{
+    background:#5b9bd5;
+}
+
+.footer hr{
+    width:85%;
+    border:2px solid rgba(255,255,255,0.2);
+    margin:30px auto;
+}
+
+.footer-text p{
+    font-size:18px;
+    color:#ddd;
+}
+@keyframes fadeInUp {
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+#home h1{
+    animation:fadeInUp 1.5s ease-in-out;
+}
+
+#home p{
+    animation:fadeInUp 2s ease-in-out;
+}
+/* Tablet */
+@media screen and (max-width: 992px){
+
+    .header{
+        width:100%;
+    }
+
+    .containers{
+        flex-direction:column;
+    }
+
+    .content{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .gallery{
+        width:100%;
+    }
+    .corner-rt img,
+    .corner-lb img{
+        height:50px;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px){
+
+    body{
+        padding:10px;
+    }
+
+    nav{
+        flex-direction:column;
+        text-align:center;
+    }
+    h1{
+        font-size: 16px;
+    }
+    p{
+      font-size:16px;
+      line-height: 1.6;
+
+    }
+    .HOME p{
+        padding:0 15px;
+    }
+    .socail-icons{
+        font-size: 28px;
+    }
+
+    .links{
+        flex-direction:column;
+        gap:10px;
+        padding:0;
+    }
+
+    .links li a{
+        width:200px;
+        margin:auto;
+    }
+
+    .containers{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .content{
+        width:100%;
+        padding:20px;
+        box-sizing:border-box;
+    }
+
+    .gallery{
+        width:100%;
+        grid-template-columns:1fr;
+    }
+
+    .gallery img{
+        height:220px;
+    }
+
+    .corner-rt img,
+    .corner-lb img{
+        height:40px;
+    }
+}
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    
+    <div class="header">
+      <nav>
+        <h1 style="color: white;">RAILWAY</h1>
+        <ul class="links">
+    <li><a class="active" href="./portfolio1.html">HOME</a></li>
+    <li><a href="./about.html">ABOUT US</a></li>
+    <li><a href="./myproject.html">PROJECTS</a></li>
+    <li><a href="./blog.html">BLOG ENTRIES</a></li>
+    <li><a href="./contact.html">CONTACT</a></li>
+</ul>
+      </nav>
+      <div style="border: 1px solid lightgray;"></div>
+      <section id=home class="HOME">
+        <h1 style="text-align: center; color: white;">Introduction</h1>
+        <p style="text-align: center; color: white;">Hello, I'm Chandrika 👋
+
+          MCA Student | Aspiring Frontend Developer
+
+          Passionate about creating responsive and user-friendly websites using HTML, CSS, and Python. I love
+          learning
+          new technologies and building projects that solve real-world problems.</p>
+
+
+        <div style="text-align:center; font-size:40px;">
+          💼 🐱 📷 📧
+        </div>
+        <div class="containers">
+          <div class="content">
+            <h1>Latest Projects</h1>
+            <h2>Title:Machine Learning Model For Prediction Of SmartPhone Addiction</h2>
+            <p style="text-align: justify;">I developed a web-based application that predicts smartphone
+              addiction
+              levels based on users' social media usage patterns. The system collects usage data from
+              platforms
+              such as WhatsApp, Instagram, Facebook, Snapchat, and LinkedIn and uses machine learning
+              algorithms
+              to analyze user behavior. The application classifies users into different addiction levels and
+              provides recommendations.
+            </p><br>
+            <h2>Title:Smart Groccery List With Recipe Creator</h2>
+            <p style="text-align: justify;">The Smart Grocery List App helps users manage their grocery shopping
+              efficiently. Users can enter available ingredients, and the system generates suitable recipes
+              based
+              on those ingredients. It also automatically creates an optimized grocery list for missing items,
+              making meal planning easier and more organized.</p>
+            <br>
+            <h2> Title:Portfolio</h2>
+            <p>Designed and developed a responsive personal portfolio website using
+              HTML and CSS to showcase skills, projects, education, and contact details.</p>
+            <br>
+            <button style="background: #a95bc3;padding: 10px 15px;font-weight: normal;display: inline-block;">Continue Journal</button>
+          </div>
+          <div class="gallery">
+            <img src="./img1.jpg" alt="smartphone.img">
+            <img src="./image2.png" alt="smartphone.img">
+            <img src="./img3.jpg" alt="groceery.img">
+            <img src="./img4.png" alt="groceery.img">
+
+          </div>
+      </section>
+
+    </div>
+    
+  </div>
+  </div>
+  <div class="corner-rt">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
+    </div>
+    <div class="corner-lb">
+
+      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
+
+    </div>
+    
+  <footer class="footer">
+
+    <div class="footer-social">
+        <a href="#">FACEBOOK</a>
+        <a href="#">TWITTER</a>
+        <a href="#">INSTAGRAM</a>
+    </div>
+
+    <hr>
+
+    <div class="footer-text">
+        <p>© 2026 Chandrika. All Rights Reserved.</p>
+    </div>
+
+</footer>
+</body>
+
+</html>
