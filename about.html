@@ -2,156 +2,157 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="icon" href="./favicon.png">
-  <style>
-    body {
-      background-color: black;
-      padding:0;
-    margin:0;
-}
-    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="./favicon.png">
+    <style>
+        body {
 
-    .container {
-      /* border: 2px solid red; */
-      background-color:#4a4d57;
-      min-height: 100vh;
-      position: relative;
-      overflow-y: hidden;
-      /* width is not given since we need responce , if you want to give , give them in percentages */
-
-
-    }
-
-    .corner-lb{
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    z-index: 9999;
-}
-
-.corner-rt{
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 9999;
-}
-.corner-lb img,
-.corner-rt img{
-    height:70px;
-}
-
-    .header {
-      /* border: 2px solid red; */
-      width: 100%;
-      margin: auto;
-    }
-
-    nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 40px;
-}
-
-    .links{
-    display:flex;
-    list-style:none;
-    gap:25px;
-    align-items:center;
-}
-
-    .links li a{
-    text-decoration:none;
-    color:white;
-    padding:12px 20px;
-    transition:0.3s;
-}
-
-.links li a:hover{
-    background:#5b9bd5;
-}
-
-.active{
-    background:#5b9bd5;
-}
-
-
-    .containers {
-      display: flex;
-      gap: 30px;
-      padding: 30px;
-      
-
-    }
-
-    .content {
-      width: 55%;
-      background: #3f465f;
-      padding: 40px;
-      color: white;
-      
-    }
-
-    .gallery {
-      width: 45%;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-    }
-
-    .gallery img {
-      width: 100%;
-      height: 300px;
-      object-fit: cover;
-      transition: 0.5s;
-      display: block;
-      border-radius: 5px;
-    }
-
-    .gallery img:hover {
-      transform: scale(1.05);
-    }
-
-    .HOME {
-      animation: fadeIn 2s ease-in-out;
-    }
-    #aboutUs {
-            padding:40px 60px;
-            /* background-color: white; */
+            background-color: black;
+            padding: 20px;
         }
-.about-box{
-    width:50%;
-    margin:auto;
-    text-align:center;
-    color:black;
-    padding:30px 0;
-    background-color: white;
-    /* border:3px solid red; */
-}
 
-.about-box h1{
-    /* color:white; */
-    color:black;
-    font-size:55px;
-    margin-bottom:20px;
-}
+        .container {
 
-.about-box p{
-    width:85%;
-    margin:auto;
-    color:black;
-    line-height:2;
-    font-size:18px;
-}
+            background-color: rgb(50, 53, 58);
+            height: 90vh;
+            position: relative;
+            overflow-y: auto;
 
-.about-box hr{
-    width:100%;
-    border:1px solid black;
-    margin:30px auto;
-}
+
+        }
+
+        .corner-rt {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 9999;
+        }
+
+        .corner-lb {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 9999;
+        }
+
+        .corner-rt img,
+        .corner-lb img {
+            height: 70px;
+        }
+
+        .header {
+
+            width: 80%;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .links {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .links li a {
+            text-decoration: none;
+            color: white;
+            padding: 12px 20px;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .links li a:hover {
+            background: #5b9bd5;
+        }
+
+        .active {
+            background: #5b9bd5;
+        }
+
+        .containers {
+            display: flex;
+            gap: 30px;
+            padding: 30px;
+
+
+        }
+
+        .content {
+            width: 50%;
+            background: #3f465f;
+            padding: 40px;
+            color: white;
+
+        }
+
+        .gallery {
+            width: 45%;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: 0.5s;
+            display: block;
+            border-radius: 5px;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .HOME {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        #aboutUs {
+            padding: 40px 60px;
+
+        }
+
+        .about-box {
+            width: 60%;
+            margin: auto;
+            text-align: center;
+            color: black;
+            padding: 30px 0;
+            background-color: white;
+
+        }
+
+        .about-box h1 {
+            font-size: 48px;
+            color: #3d4045;
+            margin: 0 0 25px;
+            font-weight: 300;
+        }
+
+        .about-box p {
+            width: 80%;
+            margin: 0 auto;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .about-box hr {
+            width: 100%;
+            border: 1px solid black;
+            margin: 30px auto;
+        }
 
         .work-container {
             display: flex;
@@ -174,105 +175,204 @@
             object-fit: cover;
             border-radius: 4px;
         }
-        .footer{
-    text-align:center;
-    padding:50px 0;
-    background:#3f465f;
-    color:white;
-    margin-top:0px;
-    /* border:2px solid rgba(255,255,255,0.2); */
-}
 
-.footer-social{
-    margin-bottom:40px;
-}
+        .footer {
+            text-align: center;
+            padding: 50px 0;
+            background: #3f465f;
+            color: white;
+            margin-top: 0px;
+            /* border:2px solid rgba(255,255,255,0.2); */
+        }
 
-.footer-social a{
-    display:inline-block;
-    text-decoration:none;
-    color:white;
-    border:2px solid rgba(255,255,255,0.3);
-    padding:15px 25px;
-    margin:0 15px;
-    font-weight:bold;
-    transition:0.3s;
-}
+        .footer-social {
+            margin-bottom: 40px;
+        }
 
-.footer-social a:hover{
-    background:#5b9bd5;
-}
+        .footer-social a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 15px 25px;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
 
-.footer hr{
-    width:85%;
-    border:2px solid rgba(255,255,255,0.2);
-    margin:30px auto;
-}
+        .footer-social a:hover {
+            background: #5b9bd5;
+        }
 
-.footer-text p{
-    font-size:18px;
-    color:#ddd;
-}
-    
-     /* Tablet View */
-@media screen and (max-width: 992px){
+        .footer hr {
+            width: 85%;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin: 30px auto;
+        }
+
+        .footer-text p {
+            font-size: 18px;
+            color: #ddd;
+        }
+/* ================= TABLET ================= */
+@media screen and (max-width:992px){
+
+    body{
+        padding:15px;
+    }
+
+    .container{
+        height:auto;
+        min-height:100vh;
+    }
+
+    .header{
+        width:95%;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:15px;
+    }
+
+    .links{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    #aboutUs{
+        padding:30px 20px;
+    }
 
     .about-box{
         width:90%;
+        padding:25px;
+        box-sizing:border-box;
+    }
+
+    .about-box h1{
+        font-size:38px;
+    }
+
+    .about-box p{
+        width:100%;
+        font-size:17px;
     }
 
     .work-container{
+        display:flex;
         flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
     }
 
     .work-card{
         width:45%;
+        min-width:260px;
     }
+
     .corner-rt img,
     .corner-lb img{
-        height:50px;
+        height:55px;
+    }
+
+    .footer-social{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:10px;
     }
 }
 
-/* Mobile View */
+
+/* ================= MOBILE ================= */
 @media screen and (max-width:768px){
 
     body{
         padding:10px;
     }
 
+    .container{
+        height:auto;
+        min-height:100vh;
+    }
+
+    .header{
+        width:95%;
+    }
+
     nav{
         flex-direction:column;
+        align-items:center;
         text-align:center;
+        gap:15px;
     }
 
     .links{
         flex-direction:column;
+        width:100%;
         gap:10px;
-        padding:0;
+    }
+
+    .links li{
+        width:100%;
     }
 
     .links li a{
         display:block;
         width:100%;
+        text-align:center;
+        box-sizing:border-box;
+    }
+
+    #aboutUs{
+        padding:20px 10px;
     }
 
     .about-box{
-        width:95%;
+        width:100%;
         padding:20px;
         box-sizing:border-box;
     }
 
+    .about-box h1{
+        font-size:30px;
+    }
+
     .about-box p{
         width:100%;
+        font-size:16px;
+        line-height:1.7;
     }
 
     .work-container{
         flex-direction:column;
         align-items:center;
+        gap:20px;
     }
 
     .work-card{
         width:95%;
+        max-width:350px;
+    }
+
+    .work-card img{
+        height:220px;
+    }
+
+    /* Keep corner images */
+    .corner-rt{
+        top:10px;
+        right:10px;
+    }
+
+    .corner-lb{
+        bottom:10px;
+        left:10px;
     }
 
     .corner-rt img,
@@ -280,105 +380,118 @@
         height:40px;
     }
 
+    .footer-social{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
     .footer-social a{
-        display:block;
-        margin:10px auto;
-        width:200px;
+        width:220px;
+        text-align:center;
+        margin:0;
+    }
+
+    .footer-text p{
+        font-size:16px;
     }
 }
-
-  </style>
+        
+    </style>
 </head>
 
 <body>
-  <div class="container">
-    
-    <div class="header">
-      <nav>
-        <h1 style="color: white;">RAILWAY</h1>
-        <ul class="links">
-    <li><a class="active" href="./index.html">HOME</a></li>
-    <li><a href="./about.html">ABOUT US</a></li>
-    <li><a href="./myproject.html">PROJECTS</a></li>
-    <li><a href="./blog.html">BLOG ENTRIES</a></li>
-    <li><a href="./contact.html">CONTACT</a></li>
-</ul>
-      </nav>
-      <div style="border: 1px solid ghostwhite;"></div>
+    <div class="container">
+
+        <div class="header">
+            <nav>
+                <h1 style="color: white;">RAILWAY</h1>
+                <ul class="links">
+                    <li><a class="active" href="./index.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT US</a></li>
+                    <li><a href="./myproject.html">PROJECTS</a></li>
+                    <li><a href="./blog.html">BLOG ENTRIES</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div style="border: 1px solid ghostwhite;"></div>
 
 
-      <section id="aboutUs">
+            <section id="aboutUs">
 
-        <div class="about-box">
-          <h1>ABOUT US</h1>
+                <div class="about-box">
+                    <h1>ABOUT US</h1>
 
-          <p>
-            Hello, I'm Chandrika, an MCA student and aspiring Frontend Developer.
-            I am passionate about building responsive and user-friendly websites
-            using HTML, CSS, Bootstrap, and Python. I enjoy learning new
-            technologies and creating projects that solve real-world problems.
-          </p>
+                    <p>
+                        Hello, I'm Chandrika, an MCA student and aspiring Frontend Developer.
+                        I am passionate about building responsive and user-friendly websites
+                        using HTML, CSS, Bootstrap, and Python. I enjoy learning new
+                        technologies and creating projects that solve real-world problems.
+                    </p>
 
-          <hr>
+                    <hr>
 
-          <h1>OUR WORK</h1>
+                    <h1>OUR WORK</h1>
+                </div>
+
+                <div class="work-container">
+
+                    <div class="work-card">
+                        <img src="./img1.jpg">
+                        <h3>Machine Learning Project</h3>
+                        <p>Prediction of Smartphone Addiction using Machine Learning.</p>
+                    </div>
+
+                    <div class="work-card">
+                        <img src="./img3.jpg">
+                        <h3>Smart Grocery App</h3>
+                        <p>Recipe Creator and Grocery List Generator.</p>
+                    </div>
+                    <div class="work-card">
+                        <img src="./Portfoliosimg.png">
+                        <h3>Portfolio</h3>
+                        <p>A simple portfolio website.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+
+
+
+        </div>
+        <div class="corner-rt">
+
+            <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png"
+                alt="">
+        </div>
+        <div class="corner-lb">
+
+            <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png"
+                alt="">
+
         </div>
 
-        <div class="work-container">
+        <footer class="footer">
 
-          <div class="work-card">
-            <img src="./img1.jpg">
-            <h3>Machine Learning Project</h3>
-            <p>Prediction of Smartphone Addiction using Machine Learning.</p>
-          </div>
+            <div class="footer-social">
+                <a href="#">FACEBOOK</a>
+                <a href="#">TWITTER</a>
+                <a href="#">INSTAGRAM</a>
+            </div>
 
-          <div class="work-card">
-            <img src="./img3.jpg">
-            <h3>Smart Grocery App</h3>
-            <p>Recipe Creator and Grocery List Generator.</p>
-          </div>
-          <div class="work-card">
-            <img src="./Portfoliosimg.png">
-            <h3>Portfolio</h3>
-            <p>A simple portfolio website.</p>
-          </div>
+            <hr>
 
-        </div>
+            <div class="footer-text">
+                <p>© 2026 Chandrika. All Rights Reserved.</p>
+            </div>
 
-      </section>
-
-
-
-
-
-      
+        </footer>
     </div>
-  </div>
-  <div class="corner-rt">
-
-      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
-    </div>
-    <div class="corner-lb">
-
-      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
-
-    </div>
-    
-  <footer class="footer">
-
-    <div class="footer-social">
-        <a href="#">FACEBOOK</a>
-        <a href="#">TWITTER</a>
-        <a href="#">INSTAGRAM</a>
-    </div>
-
-    <hr>
-
-    <div class="footer-text">
-        <p>© 2026 Chandrika. All Rights Reserved.</p>
-    </div>
-
-</footer>
 
 </body>
 

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,231 +8,316 @@
     <link rel="icon" href="./favicon.png">
     <style>
         body {
-      background-color: black;
-      padding: 20px;
-      overflow-x: hidden;
-      margin: 0;
-      
+
+            background-color: black;
+            padding: 20px;
+        }
+
+
+
+        .container {
+            background: rgb(50, 53, 58);
+            height: 90vh;
+            position: relative;
+            overflow-y: auto;
+        }
+
+        .corner-rt {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 9999;
+        }
+
+        .corner-lb {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 9999;
+        }
+
+        .corner-rt img,
+        .corner-lb img {
+            width: 70px;
+            height: 70px;
+            display: block;
+        }
+
+        .header {
+            /* border: 2px solid red; */
+            width: 80%;
+            margin: auto;
+            margin: 0 auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .links {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .links li a {
+            text-decoration: none;
+            color: white;
+            padding: 12px 20px;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .links li a:hover {
+            background: #5b9bd5;
+        }
+
+        .active {
+            background: #5b9bd5;
+        }
+
+        #contact {
+            width: 100%;
+            padding: 30px 20px;
+            background: #333740;
+            box-sizing: border-box;
+        }
+
+        .contact-info {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+        }
+
+        .contact-info h1 {
+            font-size: 55px;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #d5d5d5;
+            font-size: 22px;
+        }
+
+        .social-icons {
+            font-size: 40px;
+            margin-top: 30px;
+        }
+
+        .contact-box {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            gap: 20px;
+        }
+
+        .map-box,
+        .contact-form {
+            flex: 1;
+        }
+
+        .contact-form {
+            flex: 1;
+            background: #555962;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        .map-box iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 500px;
+            border: none;
+            display: block;
+        }
+
+
+
+
+        .contact-form h1 {
+            color: white;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .row input {
+            width: 50%;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            background: #3b3f47;
+            border: none;
+            color: white;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+        }
+
+        .contact-form textarea {
+            height: 180px;
+            resize: none;
+        }
+
+        .contact-form button {
+            padding: 15px 30px;
+            background: #5da0db;
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .contact-form button:hover {
+            background: #3d8dd3;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 50px 0;
+            background: #3f465f;
+            color: white;
+            margin-top: 0px;
+            width: 100%;
+            box-sizing: border-box;
+
+        }
+
+        .footer-social {
+            margin-bottom: 40px;
+        }
+
+        .footer-social a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 15px 25px;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            background: #5b9bd5;
+        }
+
+        .footer hr {
+            width: 85%;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin: 30px auto;
+        }
+
+        .footer-text p {
+            font-size: 18px;
+            color: #ddd;
+        }
+
+/* ================= TABLET ================= */
+@media screen and (max-width:992px){
+
+    body{
+        padding:15px;
     }
 
     .container{
-      
-      background-color:#4a4d57;
-      /* height: 100vh; */
-      position: relative;
-      overflow: hidden;
-      min-height: 100vh;
-
-      
-
+        height:auto;
+        min-height:100vh;
     }
 
-     .corner-lb{
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    z-index: 9999;
-}
-
-.corner-rt{
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 9999;
-}
-
     .header{
-    width:100%;
-}
+        width:95%;
+    }
 
-nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 50px;
-}
+    nav{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:15px;
+    }
 
-.links{
-    display:flex;
-    list-style:none;
-    gap:15px;
-    margin:0;
-    padding:0;
-}
+    .links{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
 
-.links li a{
-    text-decoration:none;
-    color:white;
-    padding:12px 20px;
-    display:block;
-    transition:0.3s;
-}
-
-.links li a:hover{
-    background:#5b9bd5;
-}
-
-.active{
-    background:#5b9bd5;
-}
-.contact-section{
-    display:flex;
-    justify-content:space-between;
-    gap:40px;
-    padding:50px;
-    background:#2f3448;
-    color:white;
-}
-
-.contact-info{
-    width:35%;
-}
-
-.contact-info h1{
-    font-size:40px;
-    margin-bottom:20px;
-}
-
-.contact-info p{
-    font-size:20px;
-    line-height:1.8;
-}
-
-.social-icons{
-    margin-top:30px;
-}
-
-.social-icons a{
-    text-decoration:none;
-    font-size:35px;
-    margin-right:20px;
-}
-
-.contact-form{
-    width:60%;
-    background:#3f465f;
-    padding:30px;
-}
-
-.contact-form h1{
-    margin-bottom:20px;
-}
-
-.row{
-    display:flex;
-    gap:20px;
-}
-
-.contact-form input{
-    width:100%;
-    padding:15px;
-    margin-bottom:20px;
-    border:none;
-    background:#2f3448;
-    color:white;
-}
-
-.contact-form textarea{
-    width:100%;
-    height:180px;
-    padding:15px;
-    border:none;
-    background:#2f3448;
-    color:white;
-    resize:none;
-}
-
-.contact-form button{
-    margin-top:20px;
-    padding:15px 30px;
-    background:lightblue;
-    border:none;
-    cursor:pointer;
-    font-weight:bold;
-}
-
-.contact-form button:hover{
-    background:lightskyblue;
-}
-.footer{
-    text-align:center;
-    padding:50px 0;
-    background:#3f465f;
-    color:white;
-    margin-top:0px;
-    
-}
-
-.footer-social{
-    margin-bottom:40px;
-}
-
-.footer-social a{
-    display:inline-block;
-    text-decoration:none;
-    color:white;
-    border:2px solid rgba(255,255,255,0.3);
-    padding:15px 25px;
-    margin:0 15px;
-    font-weight:bold;
-    transition:0.3s;
-}
-
-.footer-social a:hover{
-    background:#5b9bd5;
-}
-
-.footer hr{
-    width:85%;
-    border:2px solid rgba(255,255,255,0.2);
-    margin:30px auto;
-}
-
-.footer-text p{
-    font-size:18px;
-    color:#ddd;
-}
-/* Tablet View */
-@media screen and (max-width: 992px){
-
-    .contact-section{
+    .contact-box{
         flex-direction:column;
     }
 
-    .contact-info,
+    .map-box,
     .contact-form{
         width:100%;
-        box-sizing:border-box;
     }
 
-    .contact-info{
-        text-align:center;
+    .map-box iframe{
+        min-height:400px;
+    }
+
+    .contact-info h1{
+        font-size:45px;
+    }
+
+    .contact-info p{
+        font-size:20px;
+    }
+
+    .corner-rt img,
+    .corner-lb img{
+        width:55px;
+        height:55px;
+    }
+
+    .footer-social{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:10px;
     }
 }
 
-/* Mobile View */
-@media screen and (max-width: 768px){
+
+/* ================= MOBILE ================= */
+@media screen and (max-width:768px){
 
     body{
         padding:10px;
     }
 
     .container{
-        overflow:hidden;
-        min-height:auto;
+        height:auto;
+        min-height:100vh;
+    }
+
+    .header{
+        width:95%;
     }
 
     nav{
         flex-direction:column;
+        align-items:center;
         text-align:center;
-        padding:20px 10px;
+        gap:15px;
     }
 
     .links{
         flex-direction:column;
         width:100%;
         gap:10px;
-        margin-top:15px;
     }
 
     .links li{
@@ -239,28 +325,42 @@ nav{
     }
 
     .links li a{
+        display:block;
         width:100%;
         text-align:center;
         box-sizing:border-box;
     }
 
-    .contact-section{
-        flex-direction:column;
-        padding:20px;
+    #contact{
+        padding:20px 10px;
     }
 
-    .contact-info,
+    .contact-box{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .map-box,
     .contact-form{
         width:100%;
-        box-sizing:border-box;
+    }
+
+    .map-box iframe{
+        width:100%;
+        height:300px;
+        min-height:300px;
     }
 
     .contact-info h1{
-        font-size:30px;
+        font-size:32px;
     }
 
     .contact-info p{
         font-size:16px;
+    }
+
+    .social-icons{
+        font-size:28px;
     }
 
     .row{
@@ -268,19 +368,33 @@ nav{
         gap:0;
     }
 
-    .contact-form input,
-    .contact-form textarea{
+    .row input{
         width:100%;
-        box-sizing:border-box;
+    }
+
+    .contact-form{
+        padding:20px;
     }
 
     .contact-form button{
         width:100%;
     }
 
-    .corner-rt,
+    /* Keep corner images */
+    .corner-rt{
+        top:10px;
+        right:10px;
+    }
+
     .corner-lb{
-        display:none;
+        bottom:10px;
+        left:10px;
+    }
+
+    .corner-rt img,
+    .corner-lb img{
+        width:40px;
+        height:40px;
     }
 
     .footer-social{
@@ -291,7 +405,8 @@ nav{
     }
 
     .footer-social a{
-        width:200px;
+        width:220px;
+        text-align:center;
         margin:0;
     }
 
@@ -299,84 +414,102 @@ nav{
         font-size:16px;
     }
 }
+
+
+
+        
     </style>
 </head>
+
 <body>
-    <div class="container">
-    
-    <div class="header">
-      <nav>
-    <h1 style="color:white;">RALEWAY</h1>
+    <div class="corner-rt">
 
-    <ul class="links">
-        <li><a href="./index.html">HOME</a></li>
-        <li><a href="./about.html">ABOUT US</a></li>
-        <li><a href="./myproject.html">PROJECTS</a></li>
-        <li><a href="./blog.html">BLOG ENTRIES</a></li>
-        <li><a href="./contact.html">CONTACT</a></li>
-    </ul>
-</nav>
-      <div style="border: 1px solid lightgray;"></div>
-    <section id="contact" class="contact-section">
-
-    <div class="contact-info">
-        <h1>GET IN TOUCH</h1>
-        <p>Feel free to contact me about projects, internships, or web development opportunities.</p>
-
-        <div class="social-icons">
-            <a href="#">💼</a>
-            <a href="#">📧</a>
-            <a href="#">📷</a>
-            <a href="#">🐱</a>
-        </div>
-    </div>
-
-    <div class="contact-form">
-        <h1>SEND ME A MESSAGE</h1>
-
-        <form>
-            <div class="row">
-                <input type="text" placeholder="Your Name">
-                <input type="email" placeholder="Your Email">
-            </div>
-
-            <input type="text" placeholder="Subject">
-
-            <textarea placeholder="Describe Your Project"></textarea>
-
-            <button type="submit">SEND MESSAGE</button>
-        </form>
-    </div>
-    
-    </div>
-    </div>
-
-</section>
-<div class="corner-rt">
-
-      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
+        <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-1.png" alt="">
     </div>
     <div class="corner-lb">
 
-      <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
+        <img style="height: 70px;" src="https://templatemo.com/templates/templatemo_421_raleway/img/shape-2.png" alt="">
 
     </div>
-    
-  <footer class="footer">
+    <div class="container">
 
-    <div class="footer-social">
-        <a href="#">FACEBOOK</a>
-        <a href="#">TWITTER</a>
-        <a href="#">INSTAGRAM</a>
-    </div>
+        <div class="header">
+            <nav>
+                <h1 style="color:white;">RALEWAY</h1>
 
-    <hr>
+                <ul class="links">
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT US</a></li>
+                    <li><a href="./myproject.html">PROJECTS</a></li>
+                    <li><a href="./blog.html">BLOG ENTRIES</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div style="border: 1px solid lightgray;"></div>
 
-    <div class="footer-text">
-        <p>© 2026 Chandrika. All Rights Reserved.</p>
-    </div>
+            <section id="contact">
 
-</footer>
+                <div class="contact-info">
+                    <h1>GET IN TOUCH</h1>
+
+                    <p>
+                        Feel free to talk to us about anything.
+                    </p>
+
+                    <div class="social-icons">
+                        💼 📧 📷 🐱
+                    </div>
+                </div>
+
+                <div class="contact-box">
+
+                    <div class="map-box">
+                        <iframe src="https://maps.google.com/maps?q=Anantapur&t=&z=13&ie=UTF8&iwloc=&output=embed">
+                        </iframe>
+                    </div>
+
+                    <div class="contact-form">
+
+                        <h1>SEND US A MESSAGE</h1>
+
+                        <form>
+
+                            <div class="row">
+                                <input type="text" placeholder="Your Name">
+                                <input type="email" placeholder="Your Email">
+                            </div>
+
+                            <input type="text" placeholder="Subject">
+
+                            <textarea placeholder="Describe Your Project"></textarea>
+
+                            <button>SEND MESSAGE</button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+        <footer class="footer">
+
+            <div class="footer-social">
+                <a href="#">FACEBOOK</a>
+                <a href="#">TWITTER</a>
+                <a href="#">INSTAGRAM</a>
+            </div>
+
+            <hr>
+
+            <div class="footer-text">
+                <p>© 2026 Chandrika. All Rights Reserved.</p>
+            </div>
+
+        </footer>
 
 </body>
+
 </html>
